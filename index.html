@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Real-robot and UniVTAC simulation demonstrations of SuTaR, a method for training tactile corrections in vision-language-action policies.">
+  <title>SuTaR: Robot Demonstrations</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#demos">Skip to the demonstrations</a>
+  <main>
+    <header class="hero" id="top">
+      <h1>SuTaR: Surrogate-Guided Tactile Residual Learning<span>for Vision-Language-Action Models</span></h1>
+      <nav class="resources" aria-label="Demonstration resources">
+        <a class="resource primary" href="#demos">Real robots</a>
+        <a class="resource" href="#simulation">Simulation</a>
+        <a class="resource" href="https://github.com/univtac/UniVTAC">UniVTAC benchmark <span aria-hidden="true">↗</span></a>
+      </nav>
+      <p class="lead">These demonstrations show how policies trained with SuTaR use fingertip tactile observations during contact-rich manipulation.</p>
+    </header>
+
+    <section id="demos" aria-labelledby="demos-title" class="wide demos">
+      <h2 id="demos-title">Real-robot demonstrations</h2>
+      <div class="demo-grid">
+        <figure>
+          <video controls playsinline preload="none" width="1568" height="852" aria-label="Single-arm bottle uprighting with synchronized camera and tactile views" poster="./assets/real_robot/01_bottle_uprighting.jpg">
+            <source src="./assets/real_robot/01_bottle_uprighting.mp4" type="video/mp4">
+            <a href="./assets/real_robot/01_bottle_uprighting.mp4">Download the bottle uprighting video</a>
+          </video>
+          <figcaption><strong>Bottle uprighting</strong><span>Single arm · Controlled release and placement</span></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" width="1568" height="852" aria-label="Single-arm peg insertion with synchronized camera and tactile views" poster="./assets/real_robot/02_peg_insertion.jpg">
+            <source src="./assets/real_robot/02_peg_insertion.mp4" type="video/mp4">
+            <a href="./assets/real_robot/02_peg_insertion.mp4">Download the peg insertion video</a>
+          </video>
+          <figcaption><strong>Peg insertion</strong><span>Single arm · 2 mm diametral clearance</span></figcaption>
+        </figure>
+        <figure class="bimanual">
+          <video controls playsinline preload="none" width="2048" height="852" aria-label="Bimanual cable connection with synchronized camera and tactile views" poster="./assets/real_robot/03_cable_connection.jpg">
+            <source src="./assets/real_robot/03_cable_connection.mp4" type="video/mp4">
+            <a href="./assets/real_robot/03_cable_connection.mp4">Download the cable connection video</a>
+          </video>
+          <figcaption><strong>Cable connection</strong><span>Two arms · Relative alignment and mating</span></figcaption>
+        </figure>
+      </div>
+      <p class="note centered">Representative recordings at original speed, with synchronized camera and tactile views. The clips do not compare methods side by side.</p>
+    </section>
+
+    <section id="simulation" class="narrow" aria-labelledby="simulation-title">
+      <h2 id="simulation-title">UniVTAC simulation demonstrations</h2>
+      <p class="note">One successful trial per task. Views from left to right: left tactile, head camera, wrist camera, and right tactile.</p>
+      <ul class="simulation-links">
+        <li><a href="./assets/simulation/01_lift_bottle.mp4">Lift bottle</a></li>
+        <li><a href="./assets/simulation/02_pull_out_key.mp4">Pull-out key</a></li>
+        <li><a href="./assets/simulation/03_lift_can.mp4">Lift can</a></li>
+        <li><a href="./assets/simulation/04_put_bottle_in_shelf.mp4">Put bottle in shelf</a></li>
+        <li><a href="./assets/simulation/05_insert_hole.mp4">Insert hole</a></li>
+        <li><a href="./assets/simulation/06_insert_tube.mp4">Insert tube</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="narrow"><span>SuTaR demonstrations</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
